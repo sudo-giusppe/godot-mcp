@@ -1,5 +1,7 @@
 # Godot MCP
 
+[![CI](https://github.com/sudo-giusppe/godot-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/sudo-giusppe/godot-mcp/actions/workflows/ci.yml)
+
 Model Context Protocol bridge between AI clients (OpenCode, Claude Code, Cursor,
 Windsurf, Codex, ...) and the **Godot 4.5 editor** plus the running game.
 
