@@ -1,0 +1,22 @@
+config_version=5
+
+[application]
+
+config/name="Godot MCP Demo"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+
+[autoload]
+
+GodotMCPRuntime="*res://addons/godot_mcp/runtime/runtime_agent.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_mcp/plugin.cfg")
+
+[godot_mcp]
+
+port=20000
+runtime/enabled=true
+runtime/port=20001
+runtime/allowed_methods=PackedStringArray("Player.greet", "*.greet")

@@ -1,0 +1,33 @@
+# Godot binaries downloaded for local testing
+.tools/
+/Godot_v*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Godot editor cache
+.godot/
+*.translation
+export_presets.cfg
+
+# OS / editors
+.DS_Store
+*.swp
+
+# Addon copied into the demo project for manual runs (see README)
+examples/demo_project/addons/
+examples/demo_project/.godot/
+
+# Local Godot binary archive
+Godot_v*.zip
+
+# Godot 4.4+ resource UID caches (regenerated on import)
+*.gd.uid
